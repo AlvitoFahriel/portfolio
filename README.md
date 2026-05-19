@@ -1,30 +1,19 @@
-# Alvito Cinematic Portfolio
+# Alvito Portfolio
 
-A premium Japanese-inspired portfolio built with Next.js App Router, TypeScript, Tailwind CSS, GSAP ScrollTrigger, Framer Motion, Lenis, shadcn/ui-style primitives, and Lucide icons.
+A personal portfolio website for Alvito Fahriel. It highlights a short profile, skills, project showcase, experience timeline, and contact links in a clean, modern layout.
 
-## Local Development
+## Sections
 
-```bash
-npm install
-npm run dev
-```
+- Home
+- About
+- Skills
+- Projects
+- Experience
+- Contact
 
-Open `http://localhost:3000`.
+## Tech Stack
 
-## Production Check
-
-```bash
-npm run lint
-npm run build
-npm audit --audit-level=moderate
-```
-
-## Deploy To Vercel
-
-```bash
-npm i -g vercel
-vercel login
-vercel --prod
-```
-
-For the first deploy, choose the current folder as the project root and keep the default Next.js settings.
+- Next.js (App Router)
+- React + TypeScript
+- Tailwind CSS
+- GSAP + Framer Motion + Lenis
